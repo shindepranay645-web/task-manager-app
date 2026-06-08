@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks App</title>
+    <link rel="stylesheet" href="style.css">
+</head>                                                                                 
+<body>
+    <div class="container">
+
+    <div class="top-buttons">
+      <button id="themeBtn">🌙 Dark Mode</button>
+      <button class="clear-btn" onclick="clearTasks()">Clear All</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search...">
+    <h1>Welcome to click button</h1>
+
+    <input type="text" id="input" placeholder="Enter your tasks">
+
+    <input type="date" id="dueDate">
+
+    <select id="priority">
+        <option value="High">🔴 High</option>
+        <option value="Medium">🟡 Medium</option>
+        <option value="Low">🟢 Low</option>
+    </select> 
+
+    <button class="add-btn" onclick="addtask()">Add</button>
+    <ul id="list"></ul>
+    
+     
+  <div class="counter-container">
+    <p class="counter">Total Tasks: <span id="taskCount">0</span></p>
+    <p class="counter">Completed: <span id="completedCount">0</span></p>
+    <p class="counter">pending: <span id="pendingCount">0</span></p>
+  </div>
+
+  </div>
+      <script src="script.js"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial,sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea,  #764ba2, #6b8dd6)
+    
+}
+.container{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+
+    padding: 30px;
+    border-radius: 15px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+}
+h1{
+    margin-bottom: 1%;
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: rgb(255, 255, 255);
+
+}
+input{
+    margin-bottom: 1.5%;
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 22px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    text-align: start;
+    
+}
+button{
+    padding:10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 22px;
+    margin-bottom: 15px;
+      
+}
+#list li{
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#list li button{
+    background: #ff4d6d;
+    color: white;
+
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#list li button:hover{
+    background: #5f3b82;
+}
+button{
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background: #536de6;
+}
+#list li input[type="checkbox"]{
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+#list li span{
+    flex: 1;
+    font-size: 20px;
+    font-weight: 500;
+}
+#list li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+li span {
+    flex: 1;
+    margin-left: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #f7f7f7;
+    word-break: break-word;
+}
+.completed {
+    text-decoration: line-through;
+    color: gray;
+    opacity: 0.7;
+}
+
+.counter {
+    margin-top: 15px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#taskCount {
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    min-width: 30px;
+    padding: 4px 10px;
+    border-radius: 50px;
+    text-align: center;
+    margin-left: 5px;
+}
+.dark-mode .container{
+    background-color:#1e1e1e;
+}
+
+.dark-mode input{
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode button{
+    background-color: #444;
+    color: white;
+}
+
+.dark-mode li{
+    background-color: #2a2a2a;
+    color: white;
+}
+.dark-mode{
+    background: #121212;
+    color: white;
+}
+.dark-mode{
+    background: #121212;
+}
+
+.dark-mode .container{
+    background: rgba(30,30,30,0.9);
+}
+
+.dark-mode input{
+    background-color: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode button{
+    background-color: #444;
+    color: white;
+}
+
+.dark-mode li{
+    background-color: #2a2a2a;
+    color: white;
+}
+
+.dark-mode .counter{
+    background: #2a2a2a;
+    color: white;
+}
+.dark-mode #list li button{
+    background: #666;
+    color: white;
+}
+
+.dark-mode #list li button:hover{
+    background: #888;
+}
+.counter-container{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+.counter{
+    margin: 0;
+}
+
+.date{
+    background: #3b82f6;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    flex: 0 0 120px;
+    text-align: center;
+}
+.high{
+    background: #ff4d4d;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    flex: 0 !important;
+
+}
+
+.medium{
+    background: #ffa500;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    flex: 0 !important;
+
+}
+
+.low{
+    background: #28a745;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-weight: bold; 
+    flex: 0 !important;
+
+}
+#priority{
+    width: 100%;
+    padding: 10px 15px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: 1px solid grey;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.add-btn{
+    display: block;
+    width: 50%;
+    margin: 15px auto;
+    font-size: 22px;
+}
+.top-buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
